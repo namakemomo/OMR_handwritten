@@ -1,0 +1,12 @@
+train:
+  - /home/nozaki/onpu_12class_anotation_groups_patched/group4/images
+  - /home/nozaki/onpu_12class_anotation_groups_patched/group5/images
+  - /home/nozaki/onpu_12class_anotation_groups_patched/group6/images
+  - /home/nozaki/onpu_12class_anotation_groups_patched/group7/images
+  - /home/nozaki/onpu_12class_anotation_groups_patched/group1/images
+
+val: /home/nozaki/onpu_12class_anotation_groups_patched/group2/images
+test: /home/nozaki/onpu_12class_anotation_groups_patched/group3/images
+
+nc: 12
+names: [ "2u", "2d", "4u", "4d", "8u", "8d", "16u", "16d", "r2w", "r4", "r8", "r16" ]
